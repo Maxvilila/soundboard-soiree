@@ -23,7 +23,7 @@
       <h1>aaaaaaaaaaaanim<br><span>chipmunks</span></h1>
       <p class="subtitle">Les meilleurs sons. Aucune dignité. <b>Appuie et assume.</b></p>
       <div class="hero-bottom">
-        <div class="sound-count"><strong id="sound-count">07</strong><span> SONS DISPONIBLES</span></div>
+        <div class="sound-count"><strong id="sound-count">—</strong><span> SONS DISPONIBLES</span></div>
         <div class="playing-status" id="playing-status"><span class="status-bars"><i></i><i></i><i></i></span> PRÊT À FAIRE DU BRUIT</div>
       </div>
     </section>
@@ -32,6 +32,20 @@
       <button class="stop-all" id="stop-all" type="button"><span>■</span> TOUT ARRÊTER</button>
     </section>
     <section class="sound-grid" id="sound-grid" aria-label="Sons"></section>
+    <details class="add-sound-help">
+      <summary>＋ AJOUTER UN NOUVEAU SON</summary>
+      <div class="help-content">
+        <p><b>3 étapes, sans toucher au code :</b></p>
+        <ol>
+          <li>Ouvre le dossier <a href="https://github.com/Maxvilila/soundboard-soiree/tree/main/assets/audio" target="_blank" rel="noopener">assets/audio sur GitHub</a>, puis ajoute ton fichier audio (MP3, WAV ou OGG).</li>
+          <li>Ouvre <a href="https://github.com/Maxvilila/soundboard-soiree/edit/main/assets/audio/sounds.json" target="_blank" rel="noopener">sounds.json</a> et ajoute une ligne dans la liste, avec le nom exact du fichier.</li>
+          <li>Enregistre avec <b>Commit changes</b>. Après quelques instants, actualise la soundboard.</li>
+        </ol>
+        <p class="example-label">EXEMPLE À AJOUTER AVANT LE crochet ] FINAL :</p>
+        <pre><code>,\n  {"name":"Mon nouveau son","file":"mon-son.mp3","emoji":"😂"}</code></pre>
+        <p class="help-note">Les sons ajoutés ici seront visibles par tout le monde après publication. L’ajout se fait sur GitHub : la page publique ne peut pas envoyer des fichiers dans ton dépôt toute seule.</p>
+      </div>
+    </details>
     <footer><span>FAIT POUR LE CHAOS <b>✳</b></span><span>UTILISATION À VOS RISQUES ET PÉRILS</span></footer>
   </main>
   <script src="app.js"></script>
