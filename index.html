@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090912">
+  <meta name="description" content="La soundboard officielle de la soirée.">
+  <title>aaaaaaaaaaaanim chipmunks — Soundboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Accueil"><span class="brand-dot"></span> SOUNDBOARD <span class="brand-muted">/ SOIRÉE</span></a>
+      <span class="live"><span></span> LIVE CHAOS</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow"><span class="spark">✳</span> LE BOUTON ROUGE N'EXISTE PAS</p>
+      <h1>aaaaaaaaaaaanim<br><span>chipmunks</span></h1>
+      <p class="subtitle">Les meilleurs sons. Aucune dignité. <b>Appuie et assume.</b></p>
+      <div class="hero-bottom">
+        <div class="sound-count"><strong id="sound-count">07</strong><span> SONS DISPONIBLES</span></div>
+        <div class="playing-status" id="playing-status"><span class="status-bars"><i></i><i></i><i></i></span> PRÊT À FAIRE DU BRUIT</div>
+      </div>
+    </section>
+    <section class="controls" aria-label="Commandes">
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher un son..." autocomplete="off"></label>
+      <button class="stop-all" id="stop-all" type="button"><span>■</span> TOUT ARRÊTER</button>
+    </section>
+    <section class="sound-grid" id="sound-grid" aria-label="Sons"></section>
+    <footer><span>FAIT POUR LE CHAOS <b>✳</b></span><span>UTILISATION À VOS RISQUES ET PÉRILS</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
