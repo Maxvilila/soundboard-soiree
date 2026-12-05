@@ -5,7 +5,8 @@ const sounds = [
   {name:"Moi j'ai pas les gauffres",file:"assets/audio/moi%20j'ai%20pas%20les%20gauffres.wav",emoji:"🧇"},
   {name:"Nik les koles",file:"assets/audio/nik%20les%20koles.wav",emoji:"💥"},
   {name:"Pas les gauffres",file:"assets/audio/pas%20les%20gauffres.wav",emoji:"🚫"},
-  {name:"Pour la kfet",file:"assets/audio/Pour%20la%20kfet.wav",emoji:"🥤"}
+  {name:"Pour la kfet",file:"assets/audio/Pour%20la%20kfet.wav",emoji:"🥤"},
+  {name:"Faute 2 jeu",file:"assets/audio/faute%202%20jeu.wav",emoji:"🥤"}
 ];
 const grid=document.querySelector("#sound-grid");
 const search=document.querySelector("#search");
