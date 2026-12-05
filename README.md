@@ -2,24 +2,22 @@
 
 Soundboard web statique, pensée pour mobile. Les sons peuvent se superposer : chaque bouton lance ou arrête son propre audio.
 
-## Installation des sons
+## Ajouter un son (sans modifier le code)
 
-Place les 7 fichiers WAV dans `assets/audio/` avec ces noms exacts :
+1. Téléverse le fichier audio (MP3, WAV ou OGG) dans `assets/audio/`.
+2. Modifie le fichier [assets/audio/sounds.json](assets/audio/sounds.json).
+3. Ajoute un objet dans la liste, en indiquant le nom, le nom exact du fichier et un emoji :
 
-- `aaaaaaaanim.wav`
-- `bizkit.wav`
-- `bourlingue je te tue.wav`
-- `moi j'ai pas les gauffres.wav`
-- `nik les koles.wav`
-- `pas les gauffres.wav`
-- `Pour la kfet.wav`
+```json
+{"name":"Mon nouveau son","file":"mon-son.mp3","emoji":"😂"}
+```
 
-## Lancer en local
+4. Enregistre le commit : le son apparaîtra sur le site après le déploiement GitHub Pages.
 
-Ouvre `index.html` dans un navigateur. Pour un hébergement, active GitHub Pages sur la branche `main`, dossier `/ (root)`.
+Les noms de fichiers doivent correspondre exactement. Pour ajouter plusieurs sons, ajoute plusieurs objets séparés par des virgules.
 
-## Ajouter un son
+## Lancer / publier
 
-Ajoute son fichier dans `assets/audio/`, puis ajoute une entrée dans le tableau `sounds` de `app.js`.
+Ouvre le site via GitHub Pages (Settings → Pages → Deploy from a branch → `main` → `/(root)`). Pour tester en local, utilise un petit serveur local : le navigateur doit pouvoir charger `assets/audio/sounds.json`.
 
-> Les fichiers audio ne sont pas inclus dans ce premier commit : ajoute-les dans `assets/audio/` avant de publier le site.
+> Les fichiers audio ajoutés au dépôt public seront accessibles publiquement.
